@@ -1,0 +1,82 @@
+/* src/index.css */
+
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-size: 16px;
+}
+
+:root {
+    --accent: #c62828;
+    --text-light: #cfcfcf;
+    --bg-dark: #0d0d0d;
+}
+
+body {
+    background-color: var(--bg-dark) !important;
+    color: #e6e6e6;
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+}
+
+h1, h2, h3 {
+    font-family: 'Montserrat', sans-serif;
+    color: #ffffff;
+}
+
+h2 {
+    font-size: 1.8rem;
+    color: var(--accent);
+    margin-bottom: 2rem;
+    display: block;
+}
+
+a {
+    color: var(--accent);
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: #ff5252;
+}
+
+.container {
+    width: 90%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding-top: 4rem;
+}
+/* CINEMATIC GLOW EFFECTS */
+
+.contact-title {
+  text-shadow: 0 0 10px rgba(230, 57, 70, 0.4);
+}
+
+.contact-btn {
+  box-shadow: 0 0 12px rgba(230, 57, 70, 0.35);
+}
+
+.contact-btn:hover {
+  box-shadow: 0 0 22px rgba(230, 57, 70, 0.7);
+}
+
+.contact-card {
+  box-shadow:
+    0 0 18px rgba(255, 255, 255, 0.08),
+    0 0 40px rgba(230, 57, 70, 0.1);
+}
+
+.contact-card:hover {
+  transform: translateY(-4px);
+  transition: .35s;
+  box-shadow:
+    0 0 25px rgba(255,255,255,0.12),
+    0 0 50px rgba(230,57,70,0.25);
+}
+
